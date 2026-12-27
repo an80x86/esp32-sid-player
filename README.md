@@ -93,3 +93,7 @@ Her kare önce bellekteki görünmez bir tuvale (`GFXcanvas16`) çizilir, sonra 
 
 - "Üsküdar'a Gider İken" geleneksel bir türkü. Buradaki notalar kulaktan çıkarılmış basit bir versiyon ve orijinalinden farklı yerleri olabilir.
 - Kodlardaki değişken adları ve açıklamalar öğrenmeyi kolaylaştırmak için Türkçe.
+
+## Lisans
+
+[MIT](LICENSE): Kodu dilediğin gibi kullanabilir, değiştirebilir ve paylaşabilirsin. Tek şart, lisans metnini kodla birlikte tutman. SID müzik dosyaları bu lisansın kapsamında değil, hakları bestecilerine aittir.
