@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# SID müzik dosyaları bestecilerine aittir, depoya eklenmez.
+# Sadece bu projede yazılan test melodisi paylaşılır.
+sid/*.sid
+!sid/test_melodi.sid
+sid/*.wav
+sid/*.asm
+
+# sid/ klasöründeki dosyalardan üretilir (içinde müzik dosyalarının kendisi var)
+tdisplay_sid/tunes.h
+
+# Derleme çıktıları
+build/
+*.bin
+*.elf
